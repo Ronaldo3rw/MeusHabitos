@@ -52,7 +52,6 @@ struct SignInView: View {
                 }
                 .navigationBarBackButtonHidden()
                 .onAppear {
-                    self.viewModel.testRequest()
                     self.navigationHidden = true
                 }
                 .onDisappear {
@@ -74,8 +73,7 @@ extension SignInView {
     }
     
     var titleText: some View {
-//        Text("Login")
-        Text(viewModel.testToken)
+        Text("Login")
             .foregroundColor(.green)
             .font(Font.system(.title).bold())
             .padding(.bottom, 8)

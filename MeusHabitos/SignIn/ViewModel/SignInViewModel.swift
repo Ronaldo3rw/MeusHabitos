@@ -6,11 +6,8 @@ class SignInViewModel: ObservableObject {
     @Published var email = ""
     @Published var password = ""
     
-    @Published var testToken = "" 
-    
     private var cancellable: AnyCancellable?
     private var cancellableRequest: AnyCancellable?
-    private var testCancellable: AnyCancellable?
     
     private let publisher = PassthroughSubject<Bool, Never>()
     private let interactor: SignInInteractor
@@ -33,16 +30,7 @@ class SignInViewModel: ObservableObject {
         cancellable?.cancel()
         cancellableRequest?.cancel()
     }
-    
-    func testRequest() {
-        testCancellable = interactor.fetchAuth()
-            .receive(on: DispatchQueue.main)
-            .sink { userAuth in
-                self.testToken = userAuth?.idToken ?? "Token ainda não registrado"
-            }
-    }
-    
-    
+
     func login() {
         self.uiState = .loading
         
