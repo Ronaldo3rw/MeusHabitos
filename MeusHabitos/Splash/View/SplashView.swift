@@ -56,7 +56,7 @@ extension SplashView {
 
 #Preview("Light") {
     VStack {
-        let viewModel = SplashViewModel()
+        let viewModel = SplashViewModel(interactor: SplashInteractor())
         SplashView(viewModel: viewModel)
     }.padding()
         .frame(maxWidth: .infinity, maxHeight: .infinity)
@@ -65,7 +65,7 @@ extension SplashView {
 
 #Preview("Dark") {
     VStack {
-        let viewModel = SplashViewModel()
+        let viewModel = SplashViewModel(interactor: SplashInteractor())
         SplashView(viewModel: viewModel)
     }.padding()
         .frame(maxWidth: .infinity, maxHeight: .infinity)

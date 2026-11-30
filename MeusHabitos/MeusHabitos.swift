@@ -4,7 +4,7 @@ import SwiftUI
 struct MeusHabitos: App {
     var body: some Scene {
         WindowGroup {
-            SplashView(viewModel: SplashViewModel())
+            SplashView(viewModel: SplashViewModel(interactor: SplashInteractor()))
 //            SDUIHomeView()
         }
     }

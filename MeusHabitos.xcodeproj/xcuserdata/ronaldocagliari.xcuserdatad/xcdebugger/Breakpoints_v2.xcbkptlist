@@ -18,36 +18,6 @@
             endingLineNumber = "78"
             landmarkName = "signUp()"
             landmarkType = "7">
-            <Locations>
-               <Location
-                  uuid = "BE9FEE27-9307-42DA-B2CE-3A8F088DF8B9 - ca66e508f48d1aeb"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "closure #2 (Swift.Bool) -&gt; () in MeusHabitos.SignUpViewModel.signUp() -&gt; ()"
-                  moduleName = "MeusHabitos.debug.dylib"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/ronaldocagliari/Developer/MeusHabitos/MeusHabitos/SignUp/ViewModel/SignUpViewModel.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "78"
-                  endingLineNumber = "78">
-               </Location>
-               <Location
-                  uuid = "BE9FEE27-9307-42DA-B2CE-3A8F088DF8B9 - a1bcbf3c7e7e09d0"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "closure #1 (Combine.Subscribers.Completion&lt;MeusHabitos.AppError&gt;) -&gt; () in closure #2 (Swift.Bool) -&gt; () in MeusHabitos.SignUpViewModel.signUp() -&gt; ()"
-                  moduleName = "MeusHabitos.debug.dylib"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/ronaldocagliari/Developer/MeusHabitos/MeusHabitos/SignUp/ViewModel/SignUpViewModel.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "81"
-                  endingLineNumber = "81">
-               </Location>
-            </Locations>
          </BreakpointContent>
       </BreakpointProxy>
       <BreakpointProxy

@@ -42,8 +42,6 @@ struct SignInView: View {
                                     })
                                 }
                         }
-                        
-                        
                     }
                     .frame(maxWidth: .infinity, maxHeight: .infinity)
                     .padding(.horizontal, 16)

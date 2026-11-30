@@ -15,9 +15,4 @@ extension SignInInteractor {
     func inserAuth(userAuth: UserAuth) {
         local.insertUserAuth(userAuth: userAuth)
     }
-    
-    func fetchAuth() -> Future<UserAuth?, Never> {
-        return local.getUserAuth()
-    }
-    
 }
