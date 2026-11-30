@@ -144,7 +144,7 @@ extension SignInView {
     }
 }
 
-// MARK: - PREVIEW
+// MARK: - PREFVIEW
 #Preview("Light") {
     VStack {
         let viewModel = SignInViewModel(interactor: SignInInteractor())
