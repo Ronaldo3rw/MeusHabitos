@@ -27,7 +27,7 @@ class SplashViewModel: ObservableObject {
                     self.uiState = .goToSignInScreen
                     
                     // senao se userAuth != nil && expirou -> refresh token
-                } else if (Date().timeIntervalSince1970 > Date().timeIntervalSince1970 + Double(userAuth!.expires)) {
+                } else if (Date().timeIntervalSince1970 > Double(userAuth!.expires)) {
                     // chama refresh tokem API
                     print("Token Expirou")
                     // senão -> Usuário autenticado -> tela principal
