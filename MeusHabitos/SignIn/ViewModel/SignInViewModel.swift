@@ -6,8 +6,11 @@ class SignInViewModel: ObservableObject {
     @Published var email = ""
     @Published var password = ""
     
+    @Published var testToken = "" 
+    
     private var cancellable: AnyCancellable?
     private var cancellableRequest: AnyCancellable?
+    private var testCancellable: AnyCancellable?
     
     private let publisher = PassthroughSubject<Bool, Never>()
     private let interactor: SignInInteractor
@@ -31,6 +34,15 @@ class SignInViewModel: ObservableObject {
         cancellableRequest?.cancel()
     }
     
+    func testRequest() {
+        testCancellable = interactor.fetchAuth()
+            .receive(on: DispatchQueue.main)
+            .sink { userAuth in
+                self.testToken = userAuth?.idToken ?? "Token ainda não registrado"
+            }
+    }
+    
+    
     func login() {
         self.uiState = .loading
         
@@ -42,7 +54,9 @@ class SignInViewModel: ObservableObject {
          - Failure - retorna o AppError da chamada posterior
          - Finished - termina de completar o observaval - verificou todas as mudanças de estado(success and failure)
         */
-        .receive(on: DispatchQueue.main) // Todo callback será executado na Thread principal
+        
+        // Todo callback será executado na Main Thread 
+        .receive(on: DispatchQueue.main)
         .sink { completion in
             
             
@@ -55,8 +69,14 @@ class SignInViewModel: ObservableObject {
             }
             
         } receiveValue: { success in
-            // TODO: Grava o Token
             print("LOG SUCCESS --->>> \(success)")
+            
+            let auth = UserAuth(idToken: success.accessToken,
+                                refreshToken: success.refreshToken,
+                                expires: success.expires,
+                                tokenType: success.tokenType)
+            
+            self.interactor.inserAuth(userAuth: auth)
             self.uiState = .goToHomeScreen
         }
     }
