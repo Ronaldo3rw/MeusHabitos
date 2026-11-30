@@ -7,61 +7,45 @@
       <BreakpointProxy
          BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
          <BreakpointContent
-            uuid = "A1A7753F-5E2C-4B7D-BFD2-93E28BBF8524"
-            shouldBeEnabled = "No"
-            ignoreCount = "0"
-            continueAfterRunningActions = "No"
-            filePath = "MeusHabitos/SignIn/View/SignInView.swift"
-            startingColumnNumber = "9223372036854775807"
-            endingColumnNumber = "9223372036854775807"
-            startingLineNumber = "103"
-            endingLineNumber = "103"
-            landmarkName = "enterButton"
-            landmarkType = "24">
-         </BreakpointContent>
-      </BreakpointProxy>
-      <BreakpointProxy
-         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
-         <BreakpointContent
-            uuid = "79FAD99B-2616-4D6E-A331-79F055B9FBE9"
+            uuid = "BE9FEE27-9307-42DA-B2CE-3A8F088DF8B9"
             shouldBeEnabled = "Yes"
             ignoreCount = "0"
             continueAfterRunningActions = "No"
-            filePath = "MeusHabitos/SignIn/ViewModel/SignInViewModel.swift"
+            filePath = "MeusHabitos/SignUp/ViewModel/SignUpViewModel.swift"
             startingColumnNumber = "9223372036854775807"
             endingColumnNumber = "9223372036854775807"
-            startingLineNumber = "59"
-            endingLineNumber = "59"
-            landmarkName = "login()"
+            startingLineNumber = "78"
+            endingLineNumber = "78"
+            landmarkName = "signUp()"
             landmarkType = "7">
             <Locations>
                <Location
-                  uuid = "79FAD99B-2616-4D6E-A331-79F055B9FBE9 - 42c7f081399aad53"
+                  uuid = "BE9FEE27-9307-42DA-B2CE-3A8F088DF8B9 - ca66e508f48d1aeb"
                   shouldBeEnabled = "Yes"
                   ignoreCount = "0"
                   continueAfterRunningActions = "No"
-                  symbolName = "closure #2 (MeusHabitos.SignInResponse) -&gt; () in MeusHabitos.SignInViewModel.login() -&gt; ()"
+                  symbolName = "closure #2 (Swift.Bool) -&gt; () in MeusHabitos.SignUpViewModel.signUp() -&gt; ()"
                   moduleName = "MeusHabitos.debug.dylib"
                   usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/ronaldocagliari/Developer/MeusHabitos/MeusHabitos/SignIn/ViewModel/SignInViewModel.swift"
+                  urlString = "file:///Users/ronaldocagliari/Developer/MeusHabitos/MeusHabitos/SignUp/ViewModel/SignUpViewModel.swift"
                   startingColumnNumber = "9223372036854775807"
                   endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "58"
-                  endingLineNumber = "58">
+                  startingLineNumber = "78"
+                  endingLineNumber = "78">
                </Location>
                <Location
-                  uuid = "79FAD99B-2616-4D6E-A331-79F055B9FBE9 - 42c7f081399aad72"
+                  uuid = "BE9FEE27-9307-42DA-B2CE-3A8F088DF8B9 - a1bcbf3c7e7e09d0"
                   shouldBeEnabled = "Yes"
                   ignoreCount = "0"
                   continueAfterRunningActions = "No"
-                  symbolName = "closure #2 (MeusHabitos.SignInResponse) -&gt; () in MeusHabitos.SignInViewModel.login() -&gt; ()"
+                  symbolName = "closure #1 (Combine.Subscribers.Completion&lt;MeusHabitos.AppError&gt;) -&gt; () in closure #2 (Swift.Bool) -&gt; () in MeusHabitos.SignUpViewModel.signUp() -&gt; ()"
                   moduleName = "MeusHabitos.debug.dylib"
                   usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/ronaldocagliari/Developer/MeusHabitos/MeusHabitos/SignIn/ViewModel/SignInViewModel.swift"
+                  urlString = "file:///Users/ronaldocagliari/Developer/MeusHabitos/MeusHabitos/SignUp/ViewModel/SignUpViewModel.swift"
                   startingColumnNumber = "9223372036854775807"
                   endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "59"
-                  endingLineNumber = "59">
+                  startingLineNumber = "81"
+                  endingLineNumber = "81">
                </Location>
             </Locations>
          </BreakpointContent>
@@ -69,79 +53,17 @@
       <BreakpointProxy
          BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
          <BreakpointContent
-            uuid = "C22AE043-CFF9-4F2F-8050-37DF1CD810F7"
+            uuid = "D357255C-C662-4DC3-9457-FC46FCF28317"
             shouldBeEnabled = "Yes"
             ignoreCount = "0"
             continueAfterRunningActions = "No"
-            filePath = "MeusHabitos/Common/Network/RemoteDataSource.swift"
+            filePath = "MeusHabitos/SignUp/ViewModel/SignUpViewModel.swift"
             startingColumnNumber = "9223372036854775807"
             endingColumnNumber = "9223372036854775807"
-            startingLineNumber = "41"
-            endingLineNumber = "41"
-            landmarkName = "login(request:)"
+            startingLineNumber = "88"
+            endingLineNumber = "88"
+            landmarkName = "signUp()"
             landmarkType = "7">
-         </BreakpointContent>
-      </BreakpointProxy>
-      <BreakpointProxy
-         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
-         <BreakpointContent
-            uuid = "B02DEA25-5E03-47C3-9DB2-849A916A0590"
-            shouldBeEnabled = "Yes"
-            ignoreCount = "0"
-            continueAfterRunningActions = "No"
-            filePath = "MeusHabitos/Common/Network/RemoteDataSource.swift"
-            startingColumnNumber = "9223372036854775807"
-            endingColumnNumber = "9223372036854775807"
-            startingLineNumber = "28"
-            endingLineNumber = "28"
-            landmarkName = "login(request:)"
-            landmarkType = "7">
-         </BreakpointContent>
-      </BreakpointProxy>
-      <BreakpointProxy
-         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
-         <BreakpointContent
-            uuid = "74C10339-CB95-4197-9DDE-D0E4903EB937"
-            shouldBeEnabled = "Yes"
-            ignoreCount = "0"
-            continueAfterRunningActions = "No"
-            filePath = "MeusHabitos/SignIn/ViewModel/SignInViewModel.swift"
-            startingColumnNumber = "9223372036854775807"
-            endingColumnNumber = "9223372036854775807"
-            startingLineNumber = "49"
-            endingLineNumber = "49"
-            landmarkName = "login()"
-            landmarkType = "7">
-            <Locations>
-               <Location
-                  uuid = "74C10339-CB95-4197-9DDE-D0E4903EB937 - 919447a677dee0a0"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "closure #1 (Combine.Subscribers.Completion&lt;MeusHabitos.AppError&gt;) -&gt; () in MeusHabitos.SignInViewModel.login() -&gt; ()"
-                  moduleName = "MeusHabitos.debug.dylib"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/ronaldocagliari/Developer/MeusHabitos/MeusHabitos/SignIn/ViewModel/SignInViewModel.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "50"
-                  endingLineNumber = "50">
-               </Location>
-               <Location
-                  uuid = "74C10339-CB95-4197-9DDE-D0E4903EB937 - 919447a677dee0a0"
-                  shouldBeEnabled = "Yes"
-                  ignoreCount = "0"
-                  continueAfterRunningActions = "No"
-                  symbolName = "closure #1 (Combine.Subscribers.Completion&lt;MeusHabitos.AppError&gt;) -&gt; () in MeusHabitos.SignInViewModel.login() -&gt; ()"
-                  moduleName = "MeusHabitos.debug.dylib"
-                  usesParentBreakpointCondition = "Yes"
-                  urlString = "file:///Users/ronaldocagliari/Developer/MeusHabitos/MeusHabitos/SignIn/ViewModel/SignInViewModel.swift"
-                  startingColumnNumber = "9223372036854775807"
-                  endingColumnNumber = "9223372036854775807"
-                  startingLineNumber = "50"
-                  endingLineNumber = "50">
-               </Location>
-            </Locations>
          </BreakpointContent>
       </BreakpointProxy>
    </Breakpoints>

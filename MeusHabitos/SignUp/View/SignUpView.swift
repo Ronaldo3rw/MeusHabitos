@@ -127,7 +127,7 @@ extension SignUpView {
 
 #Preview("Light") {
     VStack {
-        let viewModel = SignUpViewModel()
+        let viewModel = SignUpViewModel(interector: SignUpInteractor())
         SignUpView(viewModel: viewModel)
     }.padding()
         .frame(maxWidth: .infinity, maxHeight: .infinity)
@@ -136,7 +136,7 @@ extension SignUpView {
 
 #Preview("Dark") {
     VStack {
-        let viewModel = SignUpViewModel()
+        let viewModel = SignUpViewModel(interector: SignUpInteractor())
         SignUpView(viewModel: viewModel)
     }.padding()
         .frame(maxWidth: .infinity, maxHeight: .infinity)

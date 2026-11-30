@@ -3,7 +3,7 @@ import SwiftUI
 enum SplashViewRouter {
     
     static func makeSignUpView() -> some View {
-        let viewModel = SignUpViewModel()
+        let viewModel = SignUpViewModel(interector: SignUpInteractor())
         return SignUpView(viewModel: viewModel)
     }
     

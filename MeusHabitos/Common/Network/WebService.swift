@@ -47,7 +47,7 @@ enum WebService {
         let task = URLSession.shared.dataTask(with: urlRequest) { data, response, error in
             // roda em background (Non-Main Thread)
             guard let data = data, error == nil else {
-                print(error)
+//                print(error)
                 completion(.failure(.internalServerError, nil))
                 return
             }
@@ -105,25 +105,5 @@ enum WebService {
              contentType: .formUrl,
              data: components?.query?.data(using: .utf8),
              completion: completion)
-    }
-    
-    static func postUser(request: SignUpRequest,
-                         completion: @escaping (Bool?, ErrorResponse?) -> Void) {
-        call(path: .postUser, body: request) { result in
-            switch result {
-            case .failure(let error, let data):
-                if let data = data {
-                    if error == .badRequest {
-                        let decoder = JSONDecoder()
-                        let response = try? decoder.decode(ErrorResponse.self, from: data)
-                        completion(nil, response)
-                    }
-                }
-                break
-            case .success(let data):
-                completion(true, nil)
-                break
-            }
-        }
     }
 }
