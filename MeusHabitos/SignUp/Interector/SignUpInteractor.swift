@@ -4,6 +4,7 @@ import Combine
 class SignUpInteractor {
     private let remoteSignUp: SignUpRemoteDataSource = .shared
     private let remoteSignIn: SignInRemoteDataSource = .shared
+    private let local: LocalDataSource = .shared
 }
 
 extension SignUpInteractor {
@@ -13,5 +14,9 @@ extension SignUpInteractor {
     
     func login(signInRequest request: SignInRequest) -> Future<SignInResponse, AppError> {
         return remoteSignIn.login(request: request)
+    }
+    
+    func inserAuth(userAuth: UserAuth) {
+        local.insertUserAuth(userAuth: userAuth)
     }
 }

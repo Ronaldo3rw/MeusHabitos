@@ -19,10 +19,10 @@ class SignUpViewModel: ObservableObject {
     
     @Published var uiState: SignUpUIState = .none
     
-    private let interector: SignUpInteractor
+    private let interactor: SignUpInteractor
     
-    init(interector: SignUpInteractor) {
-        self.interector = interector
+    init(interactor: SignUpInteractor) {
+        self.interactor = interactor
     }
     
     deinit {
@@ -58,7 +58,7 @@ class SignUpViewModel: ObservableObject {
                                           birthday: birthday,
                                           password: password)
         
-        cancellableSignUp = interector.postUser(signUpRequest: signUpRequest)
+        cancellableSignUp = interactor.postUser(signUpRequest: signUpRequest)
             .receive(on: DispatchQueue.main)
             .sink { completion in
                 // ERROR AND FINISHED
@@ -72,8 +72,8 @@ class SignUpViewModel: ObservableObject {
                 
             } receiveValue: { created in
                 if created {
-                    self.cancellableSignIn = self.interector.login(signInRequest: SignInRequest(email: self.email,
-                                                                  password: self.password))
+                    self.cancellableSignIn = self.interactor.login(signInRequest: SignInRequest(email: self.email,
+                                                                                                password: self.password))
                     .receive(on: DispatchQueue.main)
                     .sink { completion in
                         
@@ -84,45 +84,19 @@ class SignUpViewModel: ObservableObject {
                         case .finished:
                             break
                         }
-                    } receiveValue: { successSignIn in
+                    } receiveValue: { success in
                         print("LOG CREATED --->>> \(created)")
+                        
+                        let auth = UserAuth(idToken: success.accessToken,
+                                            refreshToken: success.refreshToken,
+                                            expires: Date().timeIntervalSince1970 + Double(success.expires),
+                                            tokenType: success.tokenType)
+                        self.interactor.inserAuth(userAuth: auth)
                         self.publisher.send(created)
                         self.uiState = .success
                     }
                 }
             }
-
-        
-        
-        // Main thread
-//        interector.postUser(signUpRequest: signUpRequest) { (successResponse, errorResponse) in
-//            // Non Main Thread
-//            if let error = errorResponse {
-//                // Delega para Main Thread
-//                DispatchQueue.main.async {
-//                    self.uiState = .error(error.detail)
-//                }
-//            }
-//            
-//            if let success = successResponse {
-//                WebService.login(request: SignInRequest(email: self.email,
-//                                                        password: self.password)) { (successResponse, errorResponse) in
-//                    if let errorSignIn = errorResponse {
-//                        DispatchQueue.main.async {
-//                            self.uiState = .error(errorSignIn.detail.message)
-//                        }
-//                    }
-//                    
-//                    if let successSignIn = successResponse {
-//                        DispatchQueue.main.async {
-//                            print(successSignIn)
-//                            self.publisher.send(success)
-//                            self.uiState = .success
-//                        }
-//                    }
-//                }
-//            }
-//        }
     }
 }
 

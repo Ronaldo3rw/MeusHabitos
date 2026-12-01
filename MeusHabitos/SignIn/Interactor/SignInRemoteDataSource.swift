@@ -14,7 +14,7 @@ class SignInRemoteDataSource {
         
         return Future<SignInResponse, AppError> { promise in
         
-            WebService.call(path: .login, params: [
+            WebService.call(path: .login, method: .post, params: [
                 URLQueryItem(name: "username", value: request.email),
                 URLQueryItem(name: "password", value: request.password)
             ]) { result in
