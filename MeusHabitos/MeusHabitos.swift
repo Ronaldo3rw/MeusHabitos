@@ -8,9 +8,11 @@ struct MeusHabitos: App {
             
 //            SDUIHomeView()
             
-            let viewModel = HabitViewModel()
-            HabitView(viewModel: viewModel)
+//            let viewModel = HabitViewModel()
+//            HabitView(viewModel: viewModel)
             
+            let viewModel = HabitCardViewModel()
+            HabitCardView(viewModel: viewModel)
         }
     }
 }

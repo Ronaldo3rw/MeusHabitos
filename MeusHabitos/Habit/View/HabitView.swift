@@ -25,12 +25,18 @@ struct HabitView: View {
                                         .resizable()
                                         .scaledToFit()
                                         .frame(width: 24, height: 24, alignment: .center)
-                                    Text("Nenhum hábito encontrado :(")
                                     
+                                    Text("Nenhum hábito encontrado :(")
                                 }
                                 
+                            } else if case HabitUIState.fullList(let rows) = viewModel.uiState {
                                 
-                            } else if case HabitUIState.fullList = viewModel.uiState {
+                                LazyVStack {
+                                    
+                                    ForEach(rows, content: HabitCardView.init(viewModel:))
+                                    
+                                }
+                                .padding(.horizontal, 16)
                                 
                             } else if case HabitUIState.error = viewModel.uiState {
                                 
@@ -40,6 +46,9 @@ struct HabitView: View {
                     .navigationTitle("Meus Hábitos")
                 }
             }
+        }
+        .onAppear {
+            viewModel.onAppear()
         }
     }
 }
