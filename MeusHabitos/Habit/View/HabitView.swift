@@ -12,7 +12,7 @@ struct HabitView: View {
             } else {
                 NavigationView {
                     ScrollView(showsIndicators: false) {
-                        VStack {
+                        VStack(spacing: 16) {
                             topContainer
                             addButton
                             
@@ -86,6 +86,7 @@ extension HabitView {
         NavigationLink(destination: Text("Tela de adicionar")
             .frame(maxWidth: .infinity, maxHeight: .infinity)) {
                 Label("Criar Hábito", systemImage: "plus.app")
+                    .modifier(ButtonStyle())
             }
             .padding(.horizontal, 16)
     }
