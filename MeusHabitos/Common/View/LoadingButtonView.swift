@@ -28,6 +28,8 @@ struct LoadingButtonView: View {
     }
 }
 
+// MARK: - PREVIEW
+
 #Preview("Light") {
     VStack {
         LoadingButtonView(action: {

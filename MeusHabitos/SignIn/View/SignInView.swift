@@ -1,4 +1,5 @@
 import SwiftUI
+import DesignSystem
 
 struct SignInView: View {
     
@@ -97,11 +98,23 @@ extension SignInView {
     }
     
     var enterButton: some View {
-        LoadingButtonView(action: {
+//        LoadingButtonView(action: {
+//            viewModel.login()
+//        }, text: "Entrar",
+//        showProgress: self.viewModel.uiState == SignInUIState.loading,
+//        disable: !viewModel.email.isEmail() || viewModel.password.count < 8)
+        
+        
+        DSButtonView(action: {
             viewModel.login()
         }, text: "Entrar",
-        showProgress: self.viewModel.uiState == SignInUIState.loading,
-        disable: !viewModel.email.isEmail() || viewModel.password.count < 8)
+                 showProgress: self.viewModel.uiState == SignInUIState.loading,
+                 disable: !viewModel.email.isEmail() || viewModel.password.count < 8)
+        
+        
+        
+        
+        
     }
     
     var copyrightText: some View {

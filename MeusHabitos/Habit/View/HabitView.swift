@@ -17,7 +17,7 @@ struct HabitView: View {
                             addButton
                             
                             if case HabitUIState.emptyList = viewModel.uiState {
-
+                                
                                 Spacer(minLength: 60)
                                 
                                 VStack {
@@ -38,8 +38,16 @@ struct HabitView: View {
                                 }
                                 .padding(.horizontal, 16)
                                 
-                            } else if case HabitUIState.error = viewModel.uiState {
-                                
+                            } else if case HabitUIState.error(let msg) = viewModel.uiState {
+                                Text("")
+                                    .alert(isPresented: .constant(true)) {
+                                        Alert(title: Text("Ops! \(msg)"),
+                                              message: Text("Tentar novamente?"),
+                                              primaryButton: .default(Text("Sim")) {
+                                            viewModel.onAppear()
+                                        },
+                                              secondaryButton: .cancel())
+                                    }
                             }
                         }
                     }
@@ -106,9 +114,9 @@ extension HabitView {
 
 #Preview("Light") {
     VStack {
-//        let viewModel = HabitViewModel()
-//        HabitView(viewModel: viewModel)
-        HomeViewRouter.makeHabitView()
+        let viewModel = HabitViewModel(interactor: HabitInteractor())
+        HabitView(viewModel: viewModel)
+//        HomeViewRouter.makeHabitView(viewModel: HabitViewModel(interactor: HabitInteractor()))
     }.padding()
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .preferredColorScheme(.light)
@@ -116,8 +124,9 @@ extension HabitView {
 
 #Preview("Dark") {
     VStack {
-        let viewModel = HabitViewModel()
+        let viewModel = HabitViewModel(interactor: HabitInteractor())
         HabitView(viewModel: viewModel)
+//        HomeViewRouter.makeHabitView(viewModel: HabitViewModel(interactor: HabitInteractor()))
     }.padding()
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .preferredColorScheme(.dark)

@@ -5,6 +5,7 @@ struct ExploreTileData: Decodable {
     let title: String
     let subtitle: String
 }
+
 struct ExploreTileComponent: View {
     let data: ExploreTileData
     

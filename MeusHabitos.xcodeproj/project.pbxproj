@@ -6,8 +6,14 @@
 	objectVersion = 90;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		096E3E8130CDA06900FBCAF0 /* DesignSystem in Frameworks */ = {isa = PBXBuildFile; productRef = 096E3E8030CDA06900FBCAF0 /* DesignSystem */; };
+		096E3E8430CDA71E00FBCAF0 /* DesignSystem in Frameworks */ = {isa = PBXBuildFile; productRef = 096E3E8330CDA71E00FBCAF0 /* DesignSystem */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		000000000000000000000120 /* MeusHabitos.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MeusHabitos.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		096E3E7E30CDA03400FBCAF0 /* DesignSystem */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = DesignSystem; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -22,6 +28,8 @@
 		000000000000000130000000 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			files = (
+				096E3E8130CDA06900FBCAF0 /* DesignSystem in Frameworks */,
+				096E3E8430CDA71E00FBCAF0 /* DesignSystem in Frameworks */,
 			);
 		};
 /* End PBXFrameworksBuildPhase section */
@@ -30,7 +38,9 @@
 		000000000000000000000001 = {
 			isa = PBXGroup;
 			children = (
+				096E3E7E30CDA03400FBCAF0 /* DesignSystem */,
 				000000000000000000000010 /* MeusHabitos */,
+				096E3E7F30CDA06900FBCAF0 /* Frameworks */,
 				000000000000000000000020 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +51,13 @@
 				000000000000000000000120 /* MeusHabitos.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		096E3E7F30CDA06900FBCAF0 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -60,6 +77,10 @@
 				000000000000000000000010 /* MeusHabitos */,
 			);
 			name = MeusHabitos;
+			packageProductDependencies = (
+				096E3E8030CDA06900FBCAF0 /* DesignSystem */,
+				096E3E8330CDA71E00FBCAF0 /* DesignSystem */,
+			);
 			productName = MyApp;
 			productReference = 000000000000000000000120 /* MeusHabitos.app */;
 			productType = "com.apple.product-type.application";
@@ -88,6 +109,9 @@
 			);
 			mainGroup = 000000000000000000000001;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				096E3E8230CDA71E00FBCAF0 /* XCLocalSwiftPackageReference "DesignSystem" */,
+			);
 			preferredProjectObjectVersion = 90;
 			productRefGroup = 000000000000000000000020 /* Products */;
 			projectDirPath = "";
@@ -345,6 +369,24 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		096E3E8230CDA71E00FBCAF0 /* XCLocalSwiftPackageReference "DesignSystem" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = DesignSystem;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		096E3E8030CDA06900FBCAF0 /* DesignSystem */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DesignSystem;
+		};
+		096E3E8330CDA71E00FBCAF0 /* DesignSystem */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DesignSystem;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 000000000000000000000000 /* Project object */;
 }
